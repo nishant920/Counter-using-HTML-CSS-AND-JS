@@ -1,0 +1,30 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.div-1{
+    color: white;
+}
+hr{
+    margin-left: 0;
+    width: 15%;
+}
+#errorMsg{
+    color: red;
+}
+.button{
+    display: flex;
+    gap: 10px;
+}
+.btn{
+    padding: 5px;
+    font-size: large;
+}
+#clear{
+    display: none;
+    padding: 5px;
+    font-size: large;
+}
